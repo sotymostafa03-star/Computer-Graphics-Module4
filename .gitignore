@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.bak
+*.bak-*
+
+# Generated output
+out/
+build/
+dist/
+
+# Godot generated files
+godot_project/.godot/
+
+# Operating system files
+.DS_Store
+Thumbs.db
